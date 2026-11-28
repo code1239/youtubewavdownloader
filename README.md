@@ -33,17 +33,6 @@ The app works with zero configuration. If you want to change where downloads are
 | `FFMPEG_DIR`   | Folder containing the ffmpeg binaries             | Windows WinGet install path    |
 | `DENO_BIN_DIR` | Folder containing the deno binary (used by yt-dlp) | `~/.deno/bin`                 |
 
-## 🐳 Running with Docker
-
-Everything (ffmpeg, yt-dlp, deno) is baked into the image, so no local setup is needed:
-
-```bash
-docker build -t youtubewavdownloader .
-docker run --rm -p 3000:3000 -v youtubewavdownloader-data:/app/youtubedownloads youtubewavdownloader
-```
-
-Mount the volume so your WAV files survive container restarts.
-
 ## 🧰 How it works
 
 - The UI lives in `src/components/Downloader.tsx` — paste from clipboard, hold Enter, remove, repeat
